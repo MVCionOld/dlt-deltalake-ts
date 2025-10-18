@@ -1,0 +1,17 @@
+[project]
+name = "test"
+version = "0.1.0"
+description = ""
+authors = []
+requires-python = ">=3.13"
+dependencies = [
+    "dlt==1.17.1",
+    "dlt[deltalake]",
+    "dlt[filesystem]",
+    "numpy==2.3.4",
+    "psutil==7.1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

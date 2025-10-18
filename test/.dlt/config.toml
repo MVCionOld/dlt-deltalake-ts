@@ -1,0 +1,3 @@
+[destination.filesystem]
+bucket_url = "./with_dlt/"
+file_format = "parquet"
